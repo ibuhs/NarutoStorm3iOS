@@ -1,0 +1,13 @@
+{
+  "title": "Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst",
+  "title_id": "4E4D085C",
+  "version": "0.0.0.9",
+  "discs": {
+    "1": {
+      "media_id": "2576927D",
+      "executables": {
+        "default.xex": "3dcf81775e8ae754752014c7a947e577f5c8fcba2cc194a51cf44d936e192f56"
+      }
+    }
+  }
+}
